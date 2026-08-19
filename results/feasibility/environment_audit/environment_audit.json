@@ -1,0 +1,243 @@
+{
+  "environments": [
+    {
+      "layout": "cramped_room",
+      "environment_kwargs": {
+        "layout": "cramped_room",
+        "agent_view_size": 2,
+        "negative_rewards": true,
+        "sample_recipe_on_delivery": true,
+        "random_agent_positions": true,
+        "max_steps": 200
+      },
+      "grid_size": [
+        5,
+        4
+      ],
+      "num_agents": 2,
+      "num_actions": 6,
+      "num_ingredients": 1,
+      "possible_recipes": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "observation_shapes": {
+        "agent_0": [
+          4,
+          5,
+          30
+        ],
+        "agent_1": [
+          4,
+          5,
+          30
+        ]
+      },
+      "sampled_recipe_encodings": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "unique_sampled_recipe_encodings": [
+        12
+      ],
+      "sampled_agent_positions": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "unique_start_position_pairs": 5
+    },
+    {
+      "layout": "cramped_room_v2",
+      "environment_kwargs": {
+        "layout": "cramped_room_v2",
+        "agent_view_size": 2,
+        "negative_rewards": true,
+        "sample_recipe_on_delivery": true,
+        "random_agent_positions": true,
+        "max_steps": 200
+      },
+      "grid_size": [
+        5,
+        4
+      ],
+      "num_agents": 2,
+      "num_actions": 6,
+      "num_ingredients": 2,
+      "possible_recipes": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "observation_shapes": {
+        "agent_0": [
+          4,
+          5,
+          34
+        ],
+        "agent_1": [
+          4,
+          5,
+          34
+        ]
+      },
+      "sampled_recipe_encodings": [
+        12,
+        24,
+        48,
+        48,
+        12,
+        48
+      ],
+      "unique_sampled_recipe_encodings": [
+        12,
+        24,
+        48
+      ],
+      "sampled_agent_positions": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      "unique_start_position_pairs": 6
+    }
+  ]
+}

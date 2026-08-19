@@ -1,0 +1,13 @@
+{
+  "model": "results/feasibility/cramped_room_additional_seeds/seed_43/model.msgpack",
+  "layout": "cramped_room",
+  "training_seed": 43,
+  "evaluation_seed_start": 10000,
+  "evaluation_seed_end": 10049,
+  "episodes": 50,
+  "mean_return": 10.0,
+  "std_return": 10.770329614269007,
+  "median_return": 0.0,
+  "min_return": 0.0,
+  "max_return": 40.0
+}

@@ -2,6 +2,8 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.DS_Store
+.uv-cache/
 
 # C extensions
 *.so
@@ -163,18 +165,8 @@ cython_debug/
 
 outputs/
 wandb/
-!**/config/*
 
-runs/
-
-download_dir
-fcp_populations
-layout_viz
-results
-
-# /human_rl/overcooked_ai
-
-# experiments
-
-overcooked_v2_experiments/human_rl/imitation/models
-overcooked_v2_experiments/human_rl/imitation/processed_data
+# Project-generated runs. Curated feasibility evidence is tracked separately.
+/results/runs/
+/results/tmp/
+/results/checkpoints/

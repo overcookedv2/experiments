@@ -1,0 +1,48 @@
+{
+  "layout": "cramped_room",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "episodes_per_pairing": 50,
+  "evaluation_seed_start": 10000,
+  "evaluation_seed_end": 10049,
+  "mean_return_matrix": [
+    [
+      14.800000190734863,
+      11.600000381469727,
+      18.399999618530273
+    ],
+    [
+      14.0,
+      8.800000190734863,
+      17.200000762939453
+    ],
+    [
+      16.0,
+      12.0,
+      16.0
+    ]
+  ],
+  "positive_return_rate_matrix": [
+    [
+      0.6,
+      0.56,
+      0.74
+    ],
+    [
+      0.58,
+      0.44,
+      0.72
+    ],
+    [
+      0.7,
+      0.6,
+      0.64
+    ]
+  ],
+  "mean_self_play_return": 13.200000127156576,
+  "mean_cross_play_return": 14.866666793823242,
+  "self_play_cross_play_gap": -1.666666666666666
+}

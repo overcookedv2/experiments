@@ -1,0 +1,68 @@
+{
+  "pilot_config": {
+    "output_dir": "results/feasibility/cramped_room_additional_seeds/seed_44",
+    "layout": "cramped_room",
+    "total_timesteps": 524288,
+    "reward_shaping_horizon": 393216,
+    "num_envs": 64,
+    "num_steps": 128,
+    "update_epochs": 2,
+    "num_minibatches": 8,
+    "max_episode_steps": 200,
+    "num_eval_episodes": 50,
+    "seed": 44,
+    "evaluation_seed": 10000
+  },
+  "training_config": {
+    "ENV_NAME": "overcooked_v2",
+    "ENV_KWARGS": {
+      "layout": "cramped_room",
+      "agent_view_size": 2,
+      "negative_rewards": true,
+      "sample_recipe_on_delivery": true,
+      "random_agent_positions": true,
+      "max_steps": 200
+    },
+    "LR": 0.00025,
+    "ANNEAL_LR": true,
+    "LR_WARMUP": 0.05,
+    "NUM_ENVS": 64,
+    "NUM_STEPS": 128,
+    "UPDATE_EPOCHS": 2,
+    "NUM_MINIBATCHES": 8,
+    "TOTAL_TIMESTEPS": 524288,
+    "REW_SHAPING_HORIZON": 393216,
+    "FC_DIM_SIZE": 128,
+    "GRU_HIDDEN_DIM": 128,
+    "CLIP_EPS": 0.2,
+    "ENT_COEF": 0.01,
+    "GAMMA": 0.99,
+    "GAE_LAMBDA": 0.95,
+    "SCALE_CLIP_EPS": false,
+    "VF_COEF": 0.5,
+    "MAX_GRAD_NORM": 0.25,
+    "ACTIVATION": "relu",
+    "SEED": 44,
+    "NUM_ACTORS": 128,
+    "NUM_UPDATES": 64,
+    "MINIBATCH_SIZE": 2048
+  },
+  "runtime": {
+    "elapsed_seconds": 719.878138500033,
+    "python": "3.10.20",
+    "jax": "0.4.38",
+    "devices": [
+      "TFRT_CPU_0"
+    ]
+  },
+  "evaluation": {
+    "evaluation_seed_start": 10000,
+    "evaluation_seed_end": 10049,
+    "episodes": 50,
+    "mean_return": 14.0,
+    "std_return": 13.416407864998739,
+    "median_return": 20.0,
+    "min_return": 0.0,
+    "max_return": 40.0
+  }
+}
