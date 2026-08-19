@@ -1,0 +1,104 @@
+{
+  "layout": "cramped_room",
+  "training_seed_count": 3,
+  "training": [
+    {
+      "seed": 42,
+      "updates": 64,
+      "final_return": 14.6875,
+      "last_8_mean_return": 14.48974609375,
+      "peak_return": 18.4814453125,
+      "peak_step": 385024,
+      "first_step_at_or_above_10": 212992
+    },
+    {
+      "seed": 43,
+      "updates": 64,
+      "final_return": 11.25,
+      "last_8_mean_return": 12.40966796875,
+      "peak_return": 14.0625,
+      "peak_step": 319488,
+      "first_step_at_or_above_10": 237568
+    },
+    {
+      "seed": 44,
+      "updates": 64,
+      "final_return": 13.125,
+      "last_8_mean_return": 15.73150634765625,
+      "peak_return": 19.345703125,
+      "peak_step": 409600,
+      "first_step_at_or_above_10": 229376
+    }
+  ],
+  "evaluation": [
+    {
+      "seed": 42,
+      "episodes": 50,
+      "mean_return": 15.2,
+      "std_return": 13.600000000000003,
+      "median_return": 20.0,
+      "min_return": 0.0,
+      "max_return": 40.0,
+      "positive_return_rate": 0.62,
+      "positive_return_rate_wilson_95": [
+        0.4815019502239357,
+        0.7413740415742278
+      ]
+    },
+    {
+      "seed": 43,
+      "episodes": 50,
+      "mean_return": 10.0,
+      "std_return": 10.770329614269007,
+      "median_return": 0.0,
+      "min_return": 0.0,
+      "max_return": 40.0,
+      "positive_return_rate": 0.48,
+      "positive_return_rate_wilson_95": [
+        0.3479691239550571,
+        0.6148848774119157
+      ]
+    },
+    {
+      "seed": 44,
+      "episodes": 50,
+      "mean_return": 14.0,
+      "std_return": 13.416407864998739,
+      "median_return": 20.0,
+      "min_return": 0.0,
+      "max_return": 40.0,
+      "positive_return_rate": 0.58,
+      "positive_return_rate_wilson_95": [
+        0.4423319668777783,
+        0.7062520276543307
+      ]
+    }
+  ],
+  "across_seed_evaluation": {
+    "mean_of_seed_means": 13.066666666666668,
+    "std_of_seed_means": 2.2231109334044086,
+    "min_seed_mean": 10.0,
+    "all_seed_positive_return_rates_above_random": true
+  },
+  "across_seed_training": {
+    "mean_last_8_return": 14.210306803385416,
+    "std_last_8_return": 1.370454253558097,
+    "all_seeds_reached_return_10": true
+  },
+  "random_baseline": {
+    "seed": -1,
+    "episodes": 200,
+    "mean_return": 0.1,
+    "std_return": 1.410673597966588,
+    "median_return": 0.0,
+    "min_return": 0.0,
+    "max_return": 20.0,
+    "positive_return_rate": 0.005,
+    "positive_return_rate_wilson_95": [
+      0.0008831459893662054,
+      0.02777439986977148
+    ]
+  },
+  "recipe_conditioned_training": {},
+  "descriptive_return_gap": 12.966666666666669
+}

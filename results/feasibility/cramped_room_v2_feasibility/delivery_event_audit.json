@@ -1,0 +1,46 @@
+{
+  "layout": "cramped_room_v2",
+  "model": "results/feasibility/cramped_room_v2_early_signal/seed_45/model.msgpack",
+  "training_seed": 45,
+  "evaluation_seed_start": 20000,
+  "event_definition": "A correct-delivery episode has at least one transition where the environment State.new_correct_delivery flag is true.",
+  "counting_note": "The state field is boolean, so simultaneous correct deliveries in one transition count as one correct-delivery step.",
+  "ppo": {
+    "episodes": 50,
+    "mean_return": 11.199999809265137,
+    "std_return": 16.079801559448242,
+    "episodes_with_correct_delivery": 22,
+    "correct_delivery_episode_rate": 0.44,
+    "correct_delivery_episode_rate_wilson_95": [
+      0.3116198721023534,
+      0.5769421319985648
+    ],
+    "total_correct_delivery_steps": 31,
+    "max_correct_delivery_steps_in_episode": 3,
+    "positive_net_return_episodes": 19,
+    "positive_net_return_episode_rate": 0.38,
+    "positive_net_return_episode_rate_wilson_95": [
+      0.2586259584257722,
+      0.5184980497760643
+    ]
+  },
+  "random": {
+    "episodes": 200,
+    "mean_return": -0.20000000298023224,
+    "std_return": 1.9899749755859375,
+    "episodes_with_correct_delivery": 0,
+    "correct_delivery_episode_rate": 0.0,
+    "correct_delivery_episode_rate_wilson_95": [
+      0.0,
+      0.018846005918320894
+    ],
+    "total_correct_delivery_steps": 0,
+    "max_correct_delivery_steps_in_episode": 0,
+    "positive_net_return_episodes": 0,
+    "positive_net_return_episode_rate": 0.0,
+    "positive_net_return_episode_rate_wilson_95": [
+      0.0,
+      0.018846005918320894
+    ]
+  }
+}

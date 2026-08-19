@@ -1,0 +1,9 @@
+# Critical versions from the verified Apple Silicon CPU pilot.
+jax==0.4.38
+jaxlib==0.4.38
+flax==0.10.2
+numpy==1.26.4
+imageio==2.37.4
+
+# Bundled third-party environment and IPPO dependencies.
+-e ./JaxMARL[algs]

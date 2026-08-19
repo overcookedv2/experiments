@@ -1,0 +1,68 @@
+{
+  "pilot_config": {
+    "output_dir": "results/feasibility/cramped_room_v2_early_signal/seed_45",
+    "layout": "cramped_room_v2",
+    "total_timesteps": 1048576,
+    "reward_shaping_horizon": 524288,
+    "num_envs": 64,
+    "num_steps": 128,
+    "update_epochs": 2,
+    "num_minibatches": 8,
+    "learning_rate": 0.0005,
+    "lr_warmup": 0.001,
+    "max_episode_steps": 200,
+    "num_eval_episodes": 50,
+    "evaluation_seed": 20000,
+    "seed": 45
+  },
+  "training_config": {
+    "ENV_NAME": "overcooked_v2",
+    "ENV_KWARGS": {
+      "layout": "cramped_room_v2",
+      "agent_view_size": 2,
+      "negative_rewards": true,
+      "sample_recipe_on_delivery": true,
+      "random_agent_positions": true,
+      "max_steps": 200
+    },
+    "LR": 0.0005,
+    "ANNEAL_LR": true,
+    "LR_WARMUP": 0.001,
+    "NUM_ENVS": 64,
+    "NUM_STEPS": 128,
+    "UPDATE_EPOCHS": 2,
+    "NUM_MINIBATCHES": 8,
+    "TOTAL_TIMESTEPS": 1048576,
+    "REW_SHAPING_HORIZON": 524288,
+    "FC_DIM_SIZE": 128,
+    "GRU_HIDDEN_DIM": 128,
+    "CLIP_EPS": 0.2,
+    "ENT_COEF": 0.01,
+    "GAMMA": 0.99,
+    "GAE_LAMBDA": 0.95,
+    "SCALE_CLIP_EPS": false,
+    "VF_COEF": 0.5,
+    "MAX_GRAD_NORM": 0.25,
+    "ACTIVATION": "relu",
+    "SEED": 45,
+    "NUM_ACTORS": 128,
+    "NUM_UPDATES": 128,
+    "MINIBATCH_SIZE": 2048
+  },
+  "runtime": {
+    "elapsed_seconds": 1282.7895899160067,
+    "python": "3.10.20",
+    "jax": "0.4.38",
+    "devices": [
+      "TFRT_CPU_0"
+    ]
+  },
+  "evaluation": {
+    "episodes": 50,
+    "mean_return": 11.2,
+    "std_return": 16.079800993793427,
+    "median_return": 0.0,
+    "min_return": 0.0,
+    "max_return": 60.0
+  }
+}

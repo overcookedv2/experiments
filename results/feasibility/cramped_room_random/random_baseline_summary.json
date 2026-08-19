@@ -1,0 +1,27 @@
+{
+  "policy": "uniform_random",
+  "layout": "cramped_room",
+  "episodes": 200,
+  "mean_return": 0.10000000149011612,
+  "std_return": 1.4106736183166504,
+  "median_return": 0.0,
+  "min_return": 0.0,
+  "max_return": 20.0,
+  "positive_return_rate": 0.005,
+  "runtime": {
+    "elapsed_seconds": 0.959310959035065,
+    "python": "3.10.20",
+    "jax": "0.4.38",
+    "devices": [
+      "TFRT_CPU_0"
+    ]
+  },
+  "environment_config": {
+    "layout": "cramped_room",
+    "agent_view_size": 2,
+    "negative_rewards": true,
+    "sample_recipe_on_delivery": true,
+    "random_agent_positions": true,
+    "max_steps": 200
+  }
+}
